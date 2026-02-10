@@ -1,0 +1,14 @@
+{
+    "name": "cream-website",
+    "version": "1.0.0",
+    "description": "Root package to run both client and server",
+    "scripts": {
+        "start": "concurrently \"npm run server\" \"npm run client\"",
+        "server": "cd server && npm run dev",
+        "client": "cd client && npm run dev",
+        "install-all": "npm install && cd client && npm install && cd .. && cd server && npm install && cd .."
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
